@@ -1,0 +1,54 @@
+[0.00s - 7.16s] Hi, I'm Jay, and I recently completed my MBA at INSEAD.
+[7.16s - 12.76s] Before that, I spent around seven years in operations and program leadership, primarily
+[12.76s - 16.02s] in the automotive and e-mobility space.
+[16.02s - 19.90s] What has shaped me most professionally is working in environments where the problems
+[19.90s - 25.28s] were complex, commercially important, and highly execution-dependent.
+[25.28s - 30.52s] I've led major launch and scale-up efforts, managed supplier and stakeholder challenges
+[30.52s - 36.12s] across countries, built business cases for investment and capacity expansion, and worked
+[36.12s - 42.08s] at the intersection of engineering, operations, finance, and leadership teams.
+[42.08s - 47.74s] So over time, I became someone who is very comfortable translating ambiguity into structure
+[47.74s - 52.36s] and then driving alignment to make things happen.
+[52.36s - 57.64s] I'd say one of my core strengths is that I naturally bridge strategy and execution.
+[57.64s - 60.04s] I'm not someone who only enjoys the analytical side.
+[60.00s - 64.32s] of a problem, and I'm also not someone who only focuses on firefighting in execution.
+[65.44s - 70.16s] What I enjoy most is understanding the real strategic levers behind performance,
+[70.16s - 76.80s] whether that is cost, capacity, footprint, supplier setup, working capital, organizational bottlenecks
+[76.80s - 82.72s] or decision-making quality, and then helping organizations move from insight into action.
+[82.72s - 88.88s] Another strength I bring is credibility in operational environments.
+[89.60s - 95.36s] Because I've worked close to plans, suppliers, launches, engineering teams, and customers,
+[95.92s - 100.16s] I understand that transformation only works when it survives operational reality.
+[101.36s - 106.16s] That has made me quite pragmatic in how I think. I'm very comfortable with data and
+[106.16s - 110.16s] structured problem solving, but I also pay close attention to stakeholder dynamics,
+[110.16s - 115.36s] implementation risk, and what it actually takes to make change stick inside a business.
+[116.88s - 119.76s] More recently, I've been deliberately building my fluency in AI.
+[120.00s - 122.84s] in digital transformation through the Ironhack AI
+[122.84s - 125.32s] Consulting and Integration Bootcamp.
+[125.32s - 126.64s] For me, that is not about becoming
+[126.64s - 128.88s] a pure technical specialist.
+[128.88s - 130.52s] It is about strengthening my ability
+[130.52s - 133.84s] to identify where AI can create real value in operations
+[133.84s - 137.12s] and business settings, whether through decision support,
+[137.12s - 140.52s] workflow efficiency, analytics, forecasting,
+[140.52s - 142.76s] process optimization, or enabling
+[142.76s - 145.44s] better managerial visibility.
+[145.44s - 147.80s] I see AI as an increasingly important layer
+[147.80s - 150.96s] in transformation, especially in supply chain, procurement,
+[150.96s - 153.16s] and operations-heavy businesses, and I
+[153.16s - 155.32s] want to be someone who can connect that potential
+[155.32s - 158.48s] to real business outcomes.
+[158.48s - 160.12s] What makes me particularly excited
+[160.12s - 162.80s] about a firm like Inverto is that it
+[162.80s - 165.40s] sits exactly at the intersection where I believe
+[165.40s - 168.36s] I add the most value, operational depth,
+[168.36s - 172.04s] strategic thinking, and implementable transformation.
+[172.04s - 174.88s] I'm especially drawn to complex supply chain, procurement,
+[174.88s - 177.56s] and operations problems where clients do not just
+[177.56s - 181.68s] need a recommendation, but a partner who understands.
+[180.00s - 184.00s] how to convert that recommendation into measurable improvement.
+[184.00s - 188.00s] I think my background gives me both the credibility and the mindset for that.
+[188.00s - 193.00s] I can speak the language of operations, I can structure issues at a strategic level,
+[193.00s - 198.00s] and I'm increasingly equipped to bring digital and AI-enabled thinking into that conversation as well.
+[198.00s - 203.00s] So overall, I'd describe myself as someone with a strong operations foundation,
+[203.00s - 208.00s] a strategic lens sharpened through INSEAD, and growing AI fluency.
+[208.00s - 212.00s] I'm now looking to bring that combination into a role where I can help organizations
+[212.00s - 215.00s] solve difficult, high-impact transformation challenges.

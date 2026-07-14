@@ -1,0 +1,216 @@
+1
+00:00:00,000 --> 00:00:07,159
+Hi, I'm Jay, and I recently completed my MBA at INSEAD.
+
+2
+00:00:07,159 --> 00:00:12,760
+Before that, I spent around seven years in operations and program leadership, primarily
+
+3
+00:00:12,760 --> 00:00:16,020
+in the automotive and e-mobility space.
+
+4
+00:00:16,020 --> 00:00:19,899
+What has shaped me most professionally is working in environments where the problems
+
+5
+00:00:19,899 --> 00:00:25,280
+were complex, commercially important, and highly execution-dependent.
+
+6
+00:00:25,280 --> 00:00:30,520
+I've led major launch and scale-up efforts, managed supplier and stakeholder challenges
+
+7
+00:00:30,520 --> 00:00:36,119
+across countries, built business cases for investment and capacity expansion, and worked
+
+8
+00:00:36,119 --> 00:00:42,080
+at the intersection of engineering, operations, finance, and leadership teams.
+
+9
+00:00:42,080 --> 00:00:47,740
+So over time, I became someone who is very comfortable translating ambiguity into structure
+
+10
+00:00:47,740 --> 00:00:52,360
+and then driving alignment to make things happen.
+
+11
+00:00:52,360 --> 00:00:57,639
+I'd say one of my core strengths is that I naturally bridge strategy and execution.
+
+12
+00:00:57,639 --> 00:01:00,040
+I'm not someone who only enjoys the analytical side.
+
+13
+00:01:00,000 --> 00:01:04,320
+of a problem, and I'm also not someone who only focuses on firefighting in execution.
+
+14
+00:01:05,440 --> 00:01:10,159
+What I enjoy most is understanding the real strategic levers behind performance,
+
+15
+00:01:10,159 --> 00:01:16,799
+whether that is cost, capacity, footprint, supplier setup, working capital, organizational bottlenecks
+
+16
+00:01:16,799 --> 00:01:22,719
+or decision-making quality, and then helping organizations move from insight into action.
+
+17
+00:01:22,719 --> 00:01:28,879
+Another strength I bring is credibility in operational environments.
+
+18
+00:01:29,600 --> 00:01:35,360
+Because I've worked close to plans, suppliers, launches, engineering teams, and customers,
+
+19
+00:01:35,919 --> 00:01:40,159
+I understand that transformation only works when it survives operational reality.
+
+20
+00:01:41,360 --> 00:01:46,159
+That has made me quite pragmatic in how I think. I'm very comfortable with data and
+
+21
+00:01:46,159 --> 00:01:50,159
+structured problem solving, but I also pay close attention to stakeholder dynamics,
+
+22
+00:01:50,159 --> 00:01:55,360
+implementation risk, and what it actually takes to make change stick inside a business.
+
+23
+00:01:56,880 --> 00:01:59,759
+More recently, I've been deliberately building my fluency in AI.
+
+24
+00:02:00,000 --> 00:02:02,839
+in digital transformation through the Ironhack AI
+
+25
+00:02:02,839 --> 00:02:05,320
+Consulting and Integration Bootcamp.
+
+26
+00:02:05,320 --> 00:02:06,639
+For me, that is not about becoming
+
+27
+00:02:06,639 --> 00:02:08,880
+a pure technical specialist.
+
+28
+00:02:08,880 --> 00:02:10,520
+It is about strengthening my ability
+
+29
+00:02:10,520 --> 00:02:13,840
+to identify where AI can create real value in operations
+
+30
+00:02:13,840 --> 00:02:17,120
+and business settings, whether through decision support,
+
+31
+00:02:17,120 --> 00:02:20,520
+workflow efficiency, analytics, forecasting,
+
+32
+00:02:20,520 --> 00:02:22,760
+process optimization, or enabling
+
+33
+00:02:22,760 --> 00:02:25,440
+better managerial visibility.
+
+34
+00:02:25,440 --> 00:02:27,799
+I see AI as an increasingly important layer
+
+35
+00:02:27,799 --> 00:02:30,959
+in transformation, especially in supply chain, procurement,
+
+36
+00:02:30,959 --> 00:02:33,159
+and operations-heavy businesses, and I
+
+37
+00:02:33,159 --> 00:02:35,319
+want to be someone who can connect that potential
+
+38
+00:02:35,319 --> 00:02:38,479
+to real business outcomes.
+
+39
+00:02:38,479 --> 00:02:40,119
+What makes me particularly excited
+
+40
+00:02:40,119 --> 00:02:42,799
+about a firm like Inverto is that it
+
+41
+00:02:42,799 --> 00:02:45,400
+sits exactly at the intersection where I believe
+
+42
+00:02:45,400 --> 00:02:48,360
+I add the most value, operational depth,
+
+43
+00:02:48,360 --> 00:02:52,040
+strategic thinking, and implementable transformation.
+
+44
+00:02:52,040 --> 00:02:54,880
+I'm especially drawn to complex supply chain, procurement,
+
+45
+00:02:54,880 --> 00:02:57,560
+and operations problems where clients do not just
+
+46
+00:02:57,560 --> 00:03:01,680
+need a recommendation, but a partner who understands.
+
+47
+00:03:00,000 --> 00:03:04,000
+how to convert that recommendation into measurable improvement.
+
+48
+00:03:04,000 --> 00:03:08,000
+I think my background gives me both the credibility and the mindset for that.
+
+49
+00:03:08,000 --> 00:03:13,000
+I can speak the language of operations, I can structure issues at a strategic level,
+
+50
+00:03:13,000 --> 00:03:18,000
+and I'm increasingly equipped to bring digital and AI-enabled thinking into that conversation as well.
+
+51
+00:03:18,000 --> 00:03:23,000
+So overall, I'd describe myself as someone with a strong operations foundation,
+
+52
+00:03:23,000 --> 00:03:28,000
+a strategic lens sharpened through INSEAD, and growing AI fluency.
+
+53
+00:03:28,000 --> 00:03:32,000
+I'm now looking to bring that combination into a role where I can help organizations
+
+54
+00:03:32,000 --> 00:03:35,000
+solve difficult, high-impact transformation challenges.
+
